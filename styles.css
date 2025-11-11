@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    position: relative;
+    min-height: 100vh;
+}
+.background {
+    background-image: url('https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29sbGVnZSUyMGNhbXB1c3xlbnwwfHwwfHx8MA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.6) blur(2px);
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    top: 0; left: 0;
+}
+.container {
+    position: relative;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.88);
+    border-radius: 10px;
+    z-index: 1;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.2);
+}
+header h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.college-pic {
+    display: block;
+    margin: 0 auto 16px auto;
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 2px 14px rgba(60,60,60,0.12);
+}
+section {
+    margin-bottom: 22px;
+}
+.gallery {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+}
+.gallery img, .recruiters img {
+    border: 2px solid #aaa;
+    border-radius: 8px;
+    background: #eee;
+}
+.recruiters {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
